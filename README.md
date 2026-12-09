@@ -7,10 +7,10 @@ A ready-to-deliver static website created from the supplied **Company Profile 20
 - About
 - Services
 - Projects (search + year filter)
-- Team
+- Authorised Applicator
 - Equipment
 - Gallery (responsive lightbox)
-- Quality & Safety
+- Testimonials
 - Contact (client-side validation)
 
 ## Features
